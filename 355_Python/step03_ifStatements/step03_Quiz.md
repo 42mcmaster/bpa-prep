@@ -20,13 +20,7 @@ This quiz has three short programs. Your teacher will tell you how much time you
 2. Start each file with a header comment (name, date, program name).
 3. Use the **exact** prompts and output shown. Same words, same spaces.
 4. Run each program with the example input, and check that it matches.
-5. Then run it with the **test input**. Copy what it printed into a comment at the bottom of your file, like this:
-
-```python
-# Test run:
-# Hours worked: 40
-# No overtime.
-```
+5. Push the programs to your GitHub repo.
 
 ---
 
@@ -88,5 +82,4 @@ You can ride!
 - [ ] All three programs run with no errors
 - [ ] The examples match exactly (count the spaces)
 - [ ] Header comment in every file
-- [ ] Test run pasted as a comment at the bottom of every file
 - [ ] Pushed to `bpaPrep/python_step03`

@@ -20,14 +20,8 @@ This quiz has three short programs. Each one uses a loop (Step 4) and an `if` (S
 2. Start each file with a header comment (name, date, program name).
 3. Use the **exact** prompts and output shown. Same words, same spaces.
 4. Run each program with the example input, and check that it matches.
-5. Then run it with the **test input**. Copy what it printed into a comment at the bottom of your file, like this:
+5. Push the programs to your GitHub repo.
 
-```python
-# Test run:
-# Number 1: 4
-# Number 2: 7
-# ...
-```
 
 ---
 
@@ -91,5 +85,4 @@ Score (-1 to stop): -1
 - [ ] All three programs run with no errors
 - [ ] The examples match exactly (count the spaces)
 - [ ] Header comment in every file
-- [ ] Test run pasted as a comment at the bottom of every file
 - [ ] Pushed to `bpaPrep/python_step04`
