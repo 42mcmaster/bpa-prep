@@ -1,6 +1,6 @@
 # Step 03 Quiz — If Statements (Python)
 
-This quiz has three short programs. Your teacher will tell you how much time you have.
+This quiz has three short programs. Mr. McMaster will tell you how much time you have.
 
 **You may use:** the [Step 3 Study Guide](step03_StudyGuide.md) and the other study guides in this repo. Nothing else.
 

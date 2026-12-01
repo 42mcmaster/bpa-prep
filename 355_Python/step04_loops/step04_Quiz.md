@@ -1,6 +1,6 @@
 # Step 04 Quiz — Loops and If Statements (Python)
 
-This quiz has three short programs. Each one uses a loop (Step 4) and an `if` (Step 3). You have **20 minutes**.
+This quiz has three short programs. Each one uses a loop (Step 4) and an `if` (Step 3). You have **~25 minutes**.
 
 **You may use:** the [Step 4 Study Guide](step04_StudyGuide.md), the [Step 3 Study Guide](../step03_ifStatements/step03_StudyGuide.md), and the other study guides in this repo. Nothing else.
 
